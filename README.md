@@ -3,6 +3,8 @@
 Logistic regression on the Statistics Canada National Graduates Survey.
 Author: Akmeiir Amirseit, SDU (course SDS 307 Modern Regression Analysis, Homework 2).
 
+**Repository:** [github.com/akmeir07/graduate-jobs-logistic-regression](https://github.com/akmeir07/graduate-jobs-logistic-regression) · **Portfolio:** [akmeir07.github.io](https://akmeir07.github.io) · **All my projects:** [github.com/akmeir07](https://github.com/akmeir07)
+
 | File | What it is |
 |---|---|
 | [`graduate_jobs_logistic_regression.ipynb`](graduate_jobs_logistic_regression.ipynb) | The full analysis, runs from top to bottom |
