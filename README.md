@@ -9,7 +9,7 @@ Author: Akmeiir Amirseit, SDU (course SDS 307 Modern Regression Analysis, Homewo
 |---|---|
 | [`graduate_jobs_logistic_regression.ipynb`](graduate_jobs_logistic_regression.ipynb) | The full analysis, runs from top to bottom |
 | `ngs2020_pumf.csv` | The data, downloaded from Statistics Canada (see below) |
-| [`key_chart.png`](key_chart.png) | The key chart shown below |
+| [`key_chart.svg`](key_chart.svg) | The key chart shown below |
 
 ## 1. Question
 
@@ -35,7 +35,7 @@ Which features of a graduate and of their study program are linked to working in
 
 The full model is right for 68.4% of graduates in the test set, against 63.7% for a model that always says "yes" (area under the ROC curve 0.69). A work placement during studies is the strongest factor: in the simple model, graduates with a work placement have 2.21 times higher odds of a closely related job. Field of study also matters: education and health graduates do best, arts and social sciences graduates do worst.
 
-![A work placement raises the odds of a related job the most](key_chart.png)
+![A work placement raises the odds of a related job the most](key_chart.svg)
 
 ## 5. What I learned
 
